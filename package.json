@@ -10,6 +10,6 @@
   "license": "ISC",
   "dependencies": {
     "json2csv": "^5.0.0",
-    "papaparse": "^5.2.0"
+    "papaparse": "^5.7.1"
   }
 }
